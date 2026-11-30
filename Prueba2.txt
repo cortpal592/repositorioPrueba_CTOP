@@ -1,0 +1,1 @@
+Este es otro ejemplo de terminal usando nano, pero lo publico al github.
